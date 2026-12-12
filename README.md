@@ -14,7 +14,11 @@ Quando uma versão estiver publicada e validada, o instalador estará disponíve
 
 ## Integridade do arquivo
 
-Cada versão deve incluir o arquivo `SHA256SUMS.txt`, com o hash SHA-256 do instalador. No PowerShell, confira o arquivo baixado com:
+Cada versão deve incluir o arquivo `SHA256SUMS.txt`, com o hash SHA-256 do instalador.
+
+[Baixar o arquivo de verificação SHA256SUMS.txt](https://github.com/agendix463/instaladores-prospecagua/releases/latest/download/SHA256SUMS.txt)
+
+No PowerShell, confira o arquivo baixado com:
 
 ```powershell
 Get-FileHash .\\ProspecAgua-Setup.exe -Algorithm SHA256
